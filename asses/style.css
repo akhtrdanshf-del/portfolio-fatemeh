@@ -1,0 +1,139 @@
+body {
+  font-family: 'Vazir', sans-serif;
+  background-color: #1c1c1c;
+  color: #fff;
+  margin: 0;
+  padding: 0;
+  direction: rtl;
+}
+
+/* هدر */
+header {
+  background-color: #111;
+  padding: 1rem 2rem;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.3);
+  animation: slideDown 1s ease;
+  width: 100%;
+  margin-left: auto;
+}
+nav ul {
+  display: flex;
+  justify-content: flex-start;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+nav li { margin-left: 2rem; }
+nav a {
+  text-decoration: none;
+  color: #fff;
+  font-weight: bold;
+  transition: color 0.3s ease, transform 0.3s ease;
+}
+nav a:hover { color: #217654; transform: scale(1.1); }
+
+/* بخش درباره من */
+.about-container {
+  display: flex;
+  flex-direction: row-reverse;
+  align-items: flex-start;
+  padding: 7rem;
+  gap: 3rem; 
+  animation: fadeIn 1.5s ease-in-out;
+  transition:transform 0.5s ease , background-color 0.5s ease;
+}
+.about-image img {
+  width: 400px;
+  border-radius: 8px;
+  box-shadow: 0 0 15px rgba(0,0,0,0.5);
+  animation: zoomIn 1.2s ease;
+}
+.about-text h1 {
+  font-size: 2.5rem;
+  margin-top: 0.5rem; 
+  margin-bottom: 0.5rem;
+  overflow: hidden;
+  white-space: nowrap;
+  animation: typing 3s steps(30, end), blink 0.7s infinite;
+}
+.subtitle { font-size: 1.2rem; margin-bottom: 1.5rem; color: #ccc; }
+
+/* دکمه‌ها */
+.buttons { display: flex; gap: 1rem; margin-bottom: 2rem; }
+.btn-outline, .btn-filled {
+  padding: 0.6rem 1.2rem;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: all 0.3s ease;
+}
+.btn-outline {
+  border: 2px solid #666;
+  color: #505f57;
+  background: transparent;
+}
+.btn-outline:hover { background-color: #217654; color: #fff; transform: scale(1.05); }
+.btn-filled {
+  background-color: #217654;
+  color: #fff;
+  animation: pulse 2s infinite;
+}
+.btn-filled:hover { background-color: #217654; transform: scale(1.05); }
+
+/* کارت‌های پروژه */
+.projects {
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  padding: 2rem;
+  flex-wrap: wrap;
+}
+.card {
+  background-color: #222;
+  padding: 1rem;
+  border-radius: 8px;
+  width: 250px;
+  box-shadow: 0 0 5px rgba(0,0,0,0.3);
+  text-align: center;
+  cursor: pointer;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  animation: fadeInUp 1.5s ease;
+}
+.card:hover { transform: translateY(-8px) scale(1.05); box-shadow: 0 8px 15px rgba(0,0,0,0.5); }
+
+/* بخش تماس */
+#contact {
+  background-color: #111;
+  padding: 2rem;
+  text-align: center;
+  animation: fadeInUp 1.5s ease;
+}
+#contact h2 {
+  font-size: 1.8rem;
+  margin-bottom: 1rem;
+  color: #217654;
+  animation: bounceIn 1.2s ease;
+}
+#contact p { font-size: 1.1rem; color: #ccc; margin: 0.5rem 0; transition: transform 0.3s ease; }
+#contact p:hover { transform: scale(1.05); color: #fff; }
+#contact a { color: #217654; text-decoration: none; margin: 0 0.5rem; transition: color 0.3s ease, transform 0.3s ease; }
+#contact a:hover { color: #fff; transform: translateY(-3px); }
+
+/* فوتر */
+footer {
+  background-color: #217654;
+  padding: 2rem;
+  text-align: center;
+  color: #fff;
+  animation: slideUp 1.5s ease;
+}
+footer p { font-size: 1rem; margin: 0.5rem 0; animation: fadeIn 2s ease-in-out; }
+
+/* انیمیشن‌ها */
+@keyframes fadeIn { from { opacity: 0; transform: translateY(20px); } to { opacity: 1; transform: translateY(0); } }
+@keyframes zoomIn { from { transform: scale(0.8); opacity: 0; } to { transform: scale(1); opacity: 1; } }
+@keyframes typing { from { width: 0; } to { width: 100%; } }
+@keyframes blink { 50% { border-color: transparent; } }
+@keyframes pulse { 0% { transform: scale(1); } 50% { transform: scale(1.08); } 100% { transform: scale(1); } }
+@keyframes fadeInUp { from { opacity: 0; transform: translateY(30px); } to { opacity: 1; transform: translateY(0); } }
+@keyframes bounceIn { 0% { transform: scale(0.5); opacity: 0; } 60% { transform: scale}}
